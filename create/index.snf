@@ -1,0 +1,8 @@
+# CASE NORMAL
+CREATE [ UNIQUE ] INDEX index_name ON name ( index_column [, ...] )
+[ COMMENT 'index_comment' ]
+[ { VISIBLE | INVISIBLE } ]
+
+# WHERE index_column
+{ colname [ ( prefix_length ) ] | ( index_expression ) }
+[ { ASC | DESC } ]

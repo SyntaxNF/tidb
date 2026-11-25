@@ -1,0 +1,31 @@
+# CASE ADD
+ALTER TABLE name ADD COLUMN colname data_type
+[ { NOT NULL | NULL } ]
+[ DEFAULT default_value ]
+[ AUTO_INCREMENT ]
+[ COMMENT 'column_comment' ]
+[ { FIRST | AFTER after_column } ]
+
+# CASE MODIFY
+ALTER TABLE name MODIFY COLUMN colname {
+    data_type
+    [ nullability ]
+    [ DEFAULT default_value ]
+    [ ON UPDATE on_update ]
+    [ auto_attribute ]
+    [ COMMENT 'column_comment' ]
+    | definition
+}
+[ { FIRST | AFTER after_column } ]
+
+# CASE RENAME
+ALTER TABLE name RENAME COLUMN colname TO new_column
+
+# CASE SET_DEFAULT
+ALTER TABLE name ALTER COLUMN colname SET DEFAULT default_value
+
+# CASE DROP_DEFAULT
+ALTER TABLE name ALTER COLUMN colname DROP DEFAULT
+
+# CASE DROP
+ALTER TABLE name DROP COLUMN colname

@@ -1,0 +1,43 @@
+# CASE NORMAL
+CREATE TABLE name (
+    column_definition [, ...]
+    [ , PRIMARY KEY ( key_column [, ...] ) [ { CLUSTERED | NONCLUSTERED } ] ]
+    [ , index_definition [, ...] ]
+    [ , foreign_definition [, ...] ]
+)
+[ DEFAULT CHARACTER SET charset ]
+[ DEFAULT COLLATE collation ]
+[ COMMENT 'table_comment' ]
+[ PARTITION BY {
+    RANGE ( partition_expression ) ( range_partition [, ...] )
+    | RANGE COLUMNS ( partition_column [, ...] ) ( range_partition [, ...] )
+    | LIST ( partition_expression ) ( list_partition [, ...] )
+    | LIST COLUMNS ( partition_column [, ...] ) ( list_partition [, ...] )
+    | HASH ( partition_expression ) PARTITIONS partition_count
+    | KEY ( partition_column [, ...] ) PARTITIONS partition_count
+} ]
+
+# CASE LIKE
+CREATE TABLE name LIKE source_table
+
+# WHERE column_definition
+colname data_type
+[ { NOT NULL | NULL } ]
+[ { DEFAULT default_value | GENERATED ALWAYS AS ( generation_expression ) [ { VIRTUAL | STORED } ] } ]
+[ AUTO_INCREMENT ]
+[ COMMENT 'column_comment' ]
+
+# WHERE index_definition
+[ UNIQUE ] INDEX index_name ( index_col [, ...] )
+
+# WHERE foreign_definition
+CONSTRAINT constraint_name FOREIGN KEY ( foreign_col [, ...] )
+REFERENCES reference_table ( reference_column [, ...] )
+[ ON DELETE { RESTRICT | CASCADE | SET NULL | NO ACTION } ]
+[ ON UPDATE { RESTRICT | CASCADE | SET NULL | NO ACTION } ]
+
+# WHERE range_partition
+PARTITION partition_name VALUES LESS THAN ( partition_bound )
+
+# WHERE list_partition
+PARTITION partition_name VALUES IN ( partition_bound )

@@ -1,0 +1,26 @@
+# CASE ADD_PRIMARY
+ALTER TABLE name ADD PRIMARY KEY ( colname [, ...] ) NONCLUSTERED
+
+# CASE ADD_UNIQUE
+ALTER TABLE name ADD CONSTRAINT constraint_name UNIQUE ( colname [, ...] )
+
+# CASE ADD_FOREIGN
+ALTER TABLE name ADD CONSTRAINT constraint_name FOREIGN KEY ( colname [, ...] )
+REFERENCES reference_table ( reference_column [, ...] )
+[ ON DELETE { RESTRICT | CASCADE | SET NULL | NO ACTION } ]
+[ ON UPDATE { RESTRICT | CASCADE | SET NULL | NO ACTION } ]
+
+# CASE ADD_CHECK
+ALTER TABLE name ADD CONSTRAINT constraint_name CHECK ( condition )
+
+# CASE DROP_PRIMARY
+ALTER TABLE name DROP PRIMARY KEY
+
+# CASE DROP_UNIQUE
+ALTER TABLE name DROP INDEX constraint_name
+
+# CASE DROP_FOREIGN
+ALTER TABLE name DROP FOREIGN KEY constraint_name
+
+# CASE DROP_CHECK
+ALTER TABLE name DROP CHECK constraint_name

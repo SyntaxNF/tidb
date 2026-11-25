@@ -1,0 +1,9 @@
+# CASE NORMAL
+CREATE OR REPLACE definition_header AS query_statement
+
+# CASE RENAME
+RENAME TABLE name TO new_name
+
+# STATEMENT query_statement
+SELECT
+WITH

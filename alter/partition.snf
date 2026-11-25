@@ -1,0 +1,33 @@
+# CASE ADD_RANGE
+ALTER TABLE name ADD PARTITION (
+    PARTITION partition_name VALUES LESS THAN ( partition_bound )
+)
+
+# CASE ADD_LIST
+ALTER TABLE name ADD PARTITION (
+    PARTITION partition_name VALUES IN ( partition_bound )
+)
+
+# CASE ADD_COUNT
+ALTER TABLE name ADD PARTITION PARTITIONS partition_count
+
+# CASE COALESCE
+ALTER TABLE name COALESCE PARTITION partition_count
+
+# CASE DROP
+ALTER TABLE name DROP PARTITION partition_name
+
+# CASE TRUNCATE
+ALTER TABLE name TRUNCATE PARTITION partition_name
+
+# CASE REORGANIZE_RANGE
+ALTER TABLE name REORGANIZE PARTITION partition_name [ , source_partition [, ...] ] INTO ( range_partition [, ...] )
+
+# CASE REORGANIZE_LIST
+ALTER TABLE name REORGANIZE PARTITION partition_name [ , source_partition [, ...] ] INTO ( list_partition [, ...] )
+
+# WHERE range_partition
+PARTITION new_partition VALUES LESS THAN ( partition_bound )
+
+# WHERE list_partition
+PARTITION new_partition VALUES IN ( partition_bound )

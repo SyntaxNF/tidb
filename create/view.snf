@@ -1,0 +1,9 @@
+# CASE NORMAL
+CREATE VIEW name
+    [ ( view_column [, ...] ) ]
+    [ SQL SECURITY { DEFINER | INVOKER } ]
+    AS query_statement
+
+# STATEMENT query_statement
+SELECT
+WITH
