@@ -1,3 +1,6 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-grant-privileges.md
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-grant-role.md
+
 # CASE SCHEMA
 GRANT { SELECT | INSERT | UPDATE | DELETE | CREATE | DROP | ALTER | INDEX | REFERENCES | CREATE VIEW | SHOW VIEW }
 ON name . * TO grantee [ WITH GRANT OPTION ]

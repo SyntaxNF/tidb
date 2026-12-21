@@ -1,2 +1,4 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-drop-table.md
+
 # CASE NORMAL
 DROP TABLE name

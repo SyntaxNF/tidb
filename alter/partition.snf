@@ -1,3 +1,6 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-alter-table.md
+# https://github.com/pingcap/docs/blob/release-8.5/partitioned-table.md#partition-management
+
 # CASE ADD_RANGE
 ALTER TABLE name ADD PARTITION (
     PARTITION partition_name VALUES LESS THAN ( partition_bound )
@@ -25,6 +28,9 @@ ALTER TABLE name REORGANIZE PARTITION partition_name [ , source_partition [, ...
 
 # CASE REORGANIZE_LIST
 ALTER TABLE name REORGANIZE PARTITION partition_name [ , source_partition [, ...] ] INTO ( list_partition [, ...] )
+
+# CASE EXCHANGE
+ALTER TABLE name EXCHANGE PARTITION partition_name WITH TABLE exchange_table [ { WITH | WITHOUT } VALIDATION ]
 
 # WHERE range_partition
 PARTITION new_partition VALUES LESS THAN ( partition_bound )

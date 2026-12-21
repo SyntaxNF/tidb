@@ -1,2 +1,4 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-alter-database.md
+
 # CASE NORMAL
 ALTER DATABASE name DEFAULT CHARACTER SET charset [ COLLATE collation ]

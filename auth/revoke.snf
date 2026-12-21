@@ -1,3 +1,6 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-revoke-privileges.md
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-revoke-role.md
+
 # CASE SCHEMA
 REVOKE { SELECT | INSERT | UPDATE | DELETE | CREATE | DROP | ALTER | INDEX | REFERENCES | CREATE VIEW | SHOW VIEW }
 ON name . * FROM grantee

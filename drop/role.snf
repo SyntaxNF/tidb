@@ -1,0 +1,4 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-drop-role.md
+
+# CASE NORMAL
+DROP ROLE [ IF EXISTS ] name [, ...]

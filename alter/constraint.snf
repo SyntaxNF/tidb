@@ -1,3 +1,8 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-alter-table.md
+# https://github.com/pingcap/docs/blob/release-8.5/constraints.md
+# https://github.com/pingcap/docs/blob/release-8.5/foreign-key.md
+# https://github.com/pingcap/docs/blob/release-8.5/clustered-indexes.md
+
 # CASE ADD_PRIMARY
 ALTER TABLE name ADD PRIMARY KEY ( colname [, ...] ) NONCLUSTERED
 

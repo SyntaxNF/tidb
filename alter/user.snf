@@ -1,3 +1,6 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-alter-user.md
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-set-default-role.md
+
 # CASE PASSWORD
 ALTER USER name IDENTIFIED BY 'password'
 

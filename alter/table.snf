@@ -1,3 +1,5 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-alter-table.md
+
 # CASE COMMENT
 ALTER TABLE name COMMENT = 'table_comment'
 

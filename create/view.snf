@@ -1,7 +1,9 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-create-view.md
+
 # CASE NORMAL
-CREATE VIEW name
-    [ ( view_column [, ...] ) ]
+CREATE
     [ SQL SECURITY { DEFINER | INVOKER } ]
+    VIEW name [ ( view_column [, ...] ) ]
     AS query_statement
 
 # STATEMENT query_statement

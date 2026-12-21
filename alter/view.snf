@@ -1,3 +1,6 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-create-view.md
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-rename-table.md
+
 # CASE NORMAL
 CREATE OR REPLACE definition_header AS query_statement
 

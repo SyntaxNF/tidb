@@ -1,3 +1,7 @@
+# https://github.com/pingcap/docs/blob/release-8.5/sql-statements/sql-statement-create-table.md
+# https://github.com/pingcap/docs/blob/release-8.5/clustered-indexes.md
+# https://github.com/pingcap/docs/blob/release-8.5/partitioned-table.md
+
 # CASE NORMAL
 CREATE TABLE name (
     column_definition [, ...]
